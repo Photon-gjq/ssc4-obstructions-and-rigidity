@@ -18,9 +18,9 @@ Let $U$ be the group of units in the oriented connected-sum monoid of homotopy f
 
 ### What Lean proves
 
-* [Cyclic lift splitting](lean/SSC4/CyclicLiftSplitting.lean) constructs the unique fixed lift and integral coefficient, proves the direct sum, and reduces triviality to injectivity of $L_2-1$. The disk map must be injective.
-* [Deck kernel](lean/SSC4/TorusDeckKernel.lean) starts with the freedom to change a lattice lift. Its result uses $\gcd(d,m)$, including $m=0$ for infinite order.
-* [Trilinear restriction and norm](lean/SSC4/TrilinearCoverNorm.lean) handles repeated entries without dividing by two. For a binary linear map with $M^{2k}=1$, no length-$2k$ norm of a symmetric trilinear form is the determinant. The proof uses the halfway involution. An [independent enumeration](python/check_free_norm.py) tests 168 matrices against 1,024 tables apiece.
+* [Cyclic lift splitting](lean/SSC4/CyclicLiftSplitting.lean) constructs the unique fixed lift and integral coefficient, proves the direct sum, and reduces triviality to injectivity of $`L_2-1`$. The disk map must be injective.
+* [Deck kernel](lean/SSC4/TorusDeckKernel.lean) starts with the freedom to change a lattice lift. Its result uses $`\gcd(d,m)`$, including $m=0$ for infinite order.
+* [Trilinear restriction and norm](lean/SSC4/TrilinearCoverNorm.lean) handles repeated entries without dividing by two. For a binary linear map with $M^{2k}=1$, the norm of a symmetric trilinear form over $2k$ terms cannot equal the determinant. The proof uses the halfway involution. An [independent enumeration](python/check_free_norm.py) tests 168 matrices against 1,024 tables apiece.
 * [Seven binary lines](lean/SSC4/SevenLinesBinaryDiff.lean) separates the signed path calculation from the unsigned sum of order-two homology classes. For every lift with nonzero total, some cyclic restriction is nonzero.
 
 The geometric input to each theorem is described in the reports. No Lean declaration asserts a fact about an actual diffeomorphism group, moduli space or embedded sphere.
