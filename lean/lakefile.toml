@@ -1,0 +1,6 @@
+name = "ssc4"
+version = "1.0.0"
+defaultTargets = ["SSC4"]
+
+[[lean_lib]]
+name = "SSC4"

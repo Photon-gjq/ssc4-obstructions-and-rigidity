@@ -1,0 +1,8 @@
+.lake/
+__pycache__/
+*.py[cod]
+.venv/
+.work/
+.DS_Store
+Thumbs.db
+/BUILD_SPEC.md
